@@ -1724,6 +1724,11 @@ a.text {
   transition: opacity 0.2s ease;
   z-index: 9999;
 }
+
+.fullscreen-hero2 h1 {
+     font-size: 1.5em;
+   }
+   
 .poster-section {
 height: 140vh;
  }
@@ -1807,6 +1812,7 @@ height: 140vh;
       margin-left: 2px;
     }
 
+   
     .container {
       width: 100%;
     }
